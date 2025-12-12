@@ -6,8 +6,8 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: "#8B5E3B", 
-        tabBarStyle: { backgroundColor: "#FFF5E1" }, 
+        tabBarActiveTintColor: "#8B5E3B",
+        tabBarStyle: { backgroundColor: "#FFF5E1" },
       }}
     >
       <Tabs.Screen
@@ -16,6 +16,15 @@ export default function TabsLayout() {
           title: "Dashboard",
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="home-outline" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="WeatherScreen"
+        options={{
+          title: "Weather",
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="cloud-outline" size={size} color={color} />
           ),
         }}
       />
